@@ -1,0 +1,258 @@
+body {
+    margin: 0;
+    font-family: 'Karla', sans-serif;
+    font-weight: bold;
+    text-align: center;
+    background-color: #1F2937;
+    color: #fff;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#hero-section {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+#password-generator-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+#password-value-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+#password-generator-btns-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+#password-generator-btns {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+#checkboxes-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+    margin: 20px 0;
+}
+
+#password-length-text {
+    margin: 10px 0;
+    color: whitesmoke;
+    text-align: center;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+    
+    #hero-section {
+        padding: 0 10px;
+    }
+    
+    #title {
+        font-size: 2rem;
+        margin-bottom: 10px;
+    }
+    
+    #subtitle {
+        font-size: 1.2rem;
+    }
+    
+    #subtitle-2 {
+        font-size: 1rem;
+        margin-top: 20px;
+    }
+    
+    #password-value-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    #checkboxes-container {
+        flex-direction: column;
+        gap: 15px;
+        margin: 15px 0;
+    }
+    
+    #password-length {
+        width: 80px;
+    }
+    
+    #generate-btn {
+        width: 100%;
+        max-width: 200px;
+    }
+}
+
+/* Tablet responsive */
+@media (min-width: 769px) and (max-width: 1024px) {
+    #hero-section {
+        max-width: 600px;
+    }
+    
+    #title {
+        font-size: 2.5rem;
+    }
+    
+    #subtitle {
+        font-size: 1.4rem;
+    }
+    
+    #password-value-container {
+        gap: 25px;
+    }
+}
+
+/* Desktop responsive */
+@media (min-width: 1025px) {
+    #hero-section {
+        max-width: 800px;
+        padding: 40px 0;
+    }
+    
+    #title {
+        font-size: 3rem;
+    }
+    
+    #subtitle {
+        font-size: 1.6rem;
+    }
+    
+    #subtitle-2 {
+        font-size: 1.2rem;
+        margin-top: 40px;
+    }
+    
+    #password-generator-btns {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+}
+#random-password {
+    color: #4ADF86;
+}
+#generate-btn {
+    color: whitesmoke;
+    background-color: #4ADF86;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+    font-weight: 650;
+}
+
+#separator {
+    border: 1px solid #2F3E53;
+    margin-top: 40px;
+}
+#passwords {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+}
+.password-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin: 0px 25px;
+}
+.password-bg {
+    background-color: #2F3E53;
+    padding: 10px;
+    border-radius: 5px;
+    width: 100%;
+    max-width: 400px;
+    height: 20px;
+    text-align: center;
+    color: #4ADF86;
+}
+#password-length {
+    margin-bottom: 8px;
+    margin-top: 15px;
+    border: none;
+    outline: none;
+    background-color: #2F3E53;
+    color: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    width: 50px;
+    color: #4ADF86;
+    font-weight: bold;
+}
+input::placeholder {
+    color: #cdcaca;
+}
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+#symbols-btn,
+#numbers-btn {
+    margin: 0;
+}
+
+#symbols-btn-label,
+#numbers-btn-label {
+    margin: 0;
+    margin-left: 8px;
+}
+.checkbox {
+    background-color: #1F2937;
+    border: 1px solid #2F3E53;
+    border-radius: 5px;
+    accent-color: #4ADF86;
+}
+.copy-btn {
+    background-color: #4ADF86;
+    color: whitesmoke;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 650;
+    margin-top: 8px;
+    width: 100%;
+    max-width: 200px;
+}
+.copy-btn:hover {
+    background-color: #3bc576;
+}
+.copy-confirm {
+    margin-top: 8px;
+    color: #4ADF86;
+    font-weight: bold;
+}
